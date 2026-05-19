@@ -1,0 +1,43 @@
+{
+  "threshold": 90,
+  "allowlist": [
+    "cricbuzz.com",
+    "espncricinfo.com",
+    "spotify.com",
+    "web.whatsapp.com"
+  ],
+  "keywords": {
+    "strongBetting": [
+      "sports book",
+      "sportsbook",
+      "bet slip",
+      "live odds",
+      "match odds",
+      "session market",
+      "cashout",
+      "place bet",
+      "bet now",
+      "demo id"
+    ],
+    "money": [
+      "deposit",
+      "withdraw",
+      "real money",
+      "stake amount",
+      "gaming wallet",
+      "add cash"
+    ],
+    "casino": [
+      "casino",
+      "roulette",
+      "blackjack",
+      "poker"
+    ],
+    "sportsContext": [
+      "ipl",
+      "cricket",
+      "t20",
+      "innings"
+    ]
+  }
+}
